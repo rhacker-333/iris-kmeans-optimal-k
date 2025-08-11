@@ -1,4 +1,4 @@
-# K-Means Clustering on Iris Dataset with Elbow Method
+# iris-kmeans-optimal-k
 
 This repository demonstrates unsupervised clustering on the classic Iris dataset using **K-Means** in R. It features an approach to select the optimal number of clusters (*k*) with the **Elbow Method**, visualizes clustering results using PCA, and provides clear step-by-step R code and explanations.
 
