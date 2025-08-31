@@ -18,13 +18,12 @@ This repository demonstrates unsupervised clustering on the classic Iris dataset
 
 ## Getting Started
 
-1. Clone this repository:
-    ```
-    git clone https://github.com/<your-username>/kmeans-iris-elbow-method.git
-    ```
-2. Open `kmeans-clustering-iris.R` in RStudio or your preferred R environment.
-3. Run the script to perform clustering and visualize results.
-4. Optionally, upload the project as a Kaggle notebook for wider sharing.
+## 🚀 Getting Started
+To reproduce the analysis:
+1. Clone this repository.
+2. Open the R notebook file - change its extension  to `.ipynb`
+3. Now open the file using Kaggle
+4. Run all cells sequentially to reproduce preprocessing, training, tuning, and evaluation steps.
 
 ## Usage Example
 
